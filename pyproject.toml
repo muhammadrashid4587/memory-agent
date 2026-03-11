@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "memory-agent"
+version = "0.1.0"
+description = "Persistent memory system for AI agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.40.0",
+    "pydantic>=2.9.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "chromadb>=0.5.0",
+    "networkx>=3.4",
+    "numpy>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24", "ruff>=0.7.0"]
